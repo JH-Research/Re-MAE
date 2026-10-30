@@ -3,7 +3,7 @@
 <h1>Re-MAE</h1>
 <h3>Rethinking Masked Autoencoders towards Geometry-Aware<br>Self-Supervised LiDAR-based 3D Object Detection</h3>
 
-<p><strong>Accepted to IEEE ICRA 2026</strong></p>
+<p><strong>Published in IEEE ICRA 2026</strong></p>
 
 <p>
 Youngho Cheon &nbsp;·&nbsp; Jae-Keun Lee &nbsp;·&nbsp; Soon Kwon &nbsp;·&nbsp; Jin-Hee Lee<sup>*</sup> &nbsp;·&nbsp; Yongseob Lim<sup>*</sup>
@@ -38,7 +38,7 @@ The paper link will be added when available.
 
 ## Citation
 
-Please cite the accepted conference paper below. Publication details will be updated when available.
+Please cite the accepted conference paper below.
 
 ```bibtex
 @inproceedings{cheon2026remae,
@@ -48,7 +48,10 @@ Please cite the accepted conference paper below. Publication details will be upd
   author    = {Cheon, Youngho and Lee, Jae-Keun and Kwon, Soon
                and Lee, Jin-Hee and Lim, Yongseob},
   booktitle = {2026 IEEE International Conference on Robotics and Automation (ICRA)},
+  pages     = {17319--17326},
   year      = {2026},
+  publisher = {IEEE},
+  doi       = {10.1109/ICRA57385.2026.11697323}
 }
 ```
 
